@@ -23,6 +23,8 @@ a{color:var(--brand-dark);text-decoration:none;font-weight:600}
 a:hover{text-decoration:underline}
 ::selection{background:var(--brand-line)}
 
+.demobar{background:#f59e0b;color:#3d2b00;text-align:center;padding:.32rem 1rem;font-size:.8rem;font-weight:600}
+
 /* ---------- topbar ---------- */
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
   background:linear-gradient(90deg,#0a6e5e,#0d8a75 55%,#12a28a);color:#fff;
@@ -152,7 +154,8 @@ table.tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:12px
 <div id="loginView"></div>
 
 <div id="appView" hidden>
-  <header class="topbar">
+  <div class="demobar">🧪 MODE UJI COBA — data tersimpan hanya di perangkat ini, tidak dikirim ke mana pun</div>
+<header class="topbar">
     <div class="brand" id="brandBox"></div>
     <div class="top-actions">
       <span id="userBadge"></span>
